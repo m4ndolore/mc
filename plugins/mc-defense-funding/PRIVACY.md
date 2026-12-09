@@ -1,9 +1,9 @@
 # Privacy Policy
 
-**MC Capture**
-Effective date: October 23, 2026 (revised November 19, 2026 to add three servers to section 5A)
+**MC Defense Funding**
+Effective date: October 23, 2026 (revised November 19, 2026 to add three servers to section 5A; revised December 8, 2026 to rename the Plugin from MC Capture to MC Defense Funding)
 
-This policy describes how the MC Capture plugin (the "Plugin") and the Merge Combinator opportunities service it connects to (the "Service") handle information. In this policy, "you" means the person using the Plugin, "Merge Combinator" means the publisher of the Plugin and operator of the Service, and "Your Information" means any document, company detail or other content you share while using the Plugin.
+This policy describes how the MC Defense Funding plugin (the "Plugin") and the Merge Combinator opportunities service it connects to (the "Service") handle information. In this policy, "you" means the person using the Plugin, "Merge Combinator" means the publisher of the Plugin and operator of the Service, and "Your Information" means any document, company detail or other content you share while using the Plugin.
 
 ## 1. What the Plugin contains
 

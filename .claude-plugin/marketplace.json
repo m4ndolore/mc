@@ -8,8 +8,8 @@
   },
   "plugins": [
     {
-      "name": "mc-capture",
-      "source": "./plugins/mc-capture",
+      "name": "mc-defense-funding",
+      "source": "./plugins/mc-defense-funding",
       "description": "Find defense funding opportunities, get weekly alerts, research incumbents and competitors, price to win, outline compliant proposals, and steel-man and red-team a bid before you write it."
     }
   ]

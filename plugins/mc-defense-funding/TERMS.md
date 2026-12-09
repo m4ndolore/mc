@@ -1,9 +1,9 @@
 # Terms of Service
 
-**MC Capture**
-Effective date: October 23, 2026 (section 7 revised to name the 1102tools servers)
+**MC Defense Funding**
+Effective date: October 23, 2026 (section 7 revised to name the 1102tools servers; revised December 8, 2026 to rename the Plugin from MC Capture to MC Defense Funding)
 
-These terms govern your use of the MC Capture plugin (the "Plugin") and the Merge Combinator opportunities service it connects to at https://api.mergecombinator.com (the "Service"). In these terms, "you" means the person using the Plugin or the Service, and "Merge Combinator" means the publisher of the Plugin and operator of the Service. By using the Plugin or the Service, you agree to these terms.
+These terms govern your use of the MC Defense Funding plugin (the "Plugin") and the Merge Combinator opportunities service it connects to at https://api.mergecombinator.com (the "Service"). In these terms, "you" means the person using the Plugin or the Service, and "Merge Combinator" means the publisher of the Plugin and operator of the Service. By using the Plugin or the Service, you agree to these terms.
 
 ## 1. What the Service provides
 
@@ -34,7 +34,7 @@ Merge Combinator may block any use that breaks these rules.
 
 ## 6. Your content
 
-Documents and information you share with Claude while using the Plugin remain yours. The Plugin does not send them to the Service. The information the Service receives is described in the Privacy Policy at https://github.com/m4ndolore/mc/blob/main/plugins/mc-capture/PRIVACY.md.
+Documents and information you share with Claude while using the Plugin remain yours. The Plugin does not send them to the Service. The information the Service receives is described in the Privacy Policy at https://github.com/m4ndolore/mc/blob/main/plugins/mc-defense-funding/PRIVACY.md.
 
 ## 7. Third-party sources and services
 

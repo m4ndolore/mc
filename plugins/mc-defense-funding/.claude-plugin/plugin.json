@@ -1,0 +1,37 @@
+{
+  "name": "mc-defense-funding",
+  "displayName": "MC Defense Funding",
+  "version": "0.4.0",
+  "description": "Defense funding for founders and small businesses. Search open SBIR/STTR, DARPA, DIU, GoColosseum, Ratio Exchange and SAM.gov opportunities, set weekly email alerts, research incumbents and competitors from USAspending, price to win from labor-rate and award data, outline compliant proposals, check FAR and DFARS clauses, steel-man and red-team a bid/no-bid decision, and draft in your own voice.",
+  "author": {
+    "name": "Merge Combinator",
+    "url": "https://mergecombinator.com"
+  },
+  "homepage": "https://github.com/m4ndolore/mc/tree/main/plugins/mc-defense-funding",
+  "repository": "https://github.com/m4ndolore/mc",
+  "documentationUrl": "https://github.com/m4ndolore/mc/blob/main/plugins/mc-defense-funding/README.md",
+  "privacyPolicyUrl": "https://github.com/m4ndolore/mc/blob/main/plugins/mc-defense-funding/PRIVACY.md",
+  "termsOfServiceUrl": "https://github.com/m4ndolore/mc/blob/main/plugins/mc-defense-funding/TERMS.md",
+  "supportUrl": "https://github.com/m4ndolore/mc/issues",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.svg",
+  "keywords": [
+    "defense",
+    "govcon",
+    "sbir",
+    "sttr",
+    "sam-gov",
+    "darpa",
+    "diu",
+    "proposals",
+    "bid-no-bid",
+    "usaspending",
+    "far",
+    "dfars",
+    "market-research",
+    "price-to-win",
+    "labor-rates",
+    "proposal-outline",
+    "compliance-matrix"
+  ]
+}

@@ -67,11 +67,34 @@ class PluginTest(unittest.TestCase):
                 description = fields.get("description", "")
                 self.assertTrue(20 < len(description) <= 1024, skill.name)
 
+    def test_gemini_manifest_matches_plugin(self):
+        for name, path in plugin_dirs():
+            manifest = json.loads((path / ".claude-plugin" / "plugin.json").read_text())
+            gemini = json.loads((path / "gemini-extension.json").read_text())
+            self.assertEqual(gemini["name"], name)
+            self.assertEqual(gemini["version"], manifest["version"])
+            mcp = json.loads((path / ".mcp.json").read_text())["mcpServers"]
+            self.assertEqual(gemini["mcpServers"], mcp)
+
     def test_relative_links_resolve(self):
         for _, path in plugin_dirs():
             for md in path.rglob("*.md"):
                 for target in re.findall(r"\]\(([^)#:]+)(?:#[^)]*)?\)", md.read_text()):
                     self.assertTrue((md.parent / target).exists(), f"{md}: {target}")
+
+
+class RegistryTest(unittest.TestCase):
+    def test_server_json_matches_plugin(self):
+        server = json.loads((ROOT / "server.json").read_text())
+        plugin_name = server["name"].rsplit("/", 1)[1]
+        path = dict(plugin_dirs())[plugin_name]
+        manifest = json.loads((path / ".claude-plugin" / "plugin.json").read_text())
+        self.assertEqual(server["version"], manifest["version"])
+        self.assertEqual(server["title"], manifest["displayName"])
+        self.assertLessEqual(len(server["description"]), 100)
+        urls = {s["url"] for s in json.loads((path / ".mcp.json").read_text())["mcpServers"].values()}
+        for remote in server["remotes"]:
+            self.assertIn(remote["url"], urls)
 
 
 if __name__ == "__main__":

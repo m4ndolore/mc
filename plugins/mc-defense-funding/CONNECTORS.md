@@ -1,6 +1,6 @@
 # Connectors
 
-MC Capture connects four MCP servers on install. Every skill also works with other connectors you already use in Claude. None of these are required.
+MC Defense Funding connects seven MCP servers on install. Every skill also works with other connectors you already use in Claude. None of these are required.
 
 ## Included with the plugin
 
@@ -28,4 +28,4 @@ The 1102tools servers are free and public, and they are not government services.
 
 Claude asks before it writes to a calendar, document or CRM. A skill that finds no connector for a step gives you the text to paste instead.
 
-Data you send through a connector you add is governed by that connector's own terms and privacy policy, not by MC Capture's.
+Data you send through a connector you add is governed by that connector's own terms and privacy policy, not by MC Defense Funding's.

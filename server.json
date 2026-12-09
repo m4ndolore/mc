@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.m4ndolore/mc-defense-funding",
+  "title": "MC Defense Funding",
+  "description": "Open defense funding opportunities (SBIR/STTR, DARPA, DIU, SAM.gov), weekly alerts, defense intel.",
+  "repository": {
+    "url": "https://github.com/m4ndolore/mc",
+    "source": "github"
+  },
+  "version": "0.4.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mergecombinator.com/mcp"
+    }
+  ]
+}

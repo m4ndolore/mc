@@ -1,6 +1,6 @@
 ---
 name: write-in-voice
-description: Draft or rewrite capture writing (proposal sections, abstracts, white papers, capability statements, emails to a program office or TPOC, LinkedIn posts) in the user's own voice, and build that voice profile from their writing samples. Also sets the voice for the plugin's own briefings and summaries. Use when someone asks to write, rewrite, tighten or "make this sound like us", or wants a voice profile for their company.
+description: Draft or rewrite proposal and outreach writing (proposal sections, abstracts, white papers, capability statements, emails to a program office or TPOC, LinkedIn posts) in the user's own voice, and build that voice profile from their writing samples. Also sets the voice for the plugin's own briefings and summaries. Use when someone asks to write, rewrite, tighten or "make this sound like us", or wants a voice profile for their company.
 ---
 
 # Write in voice

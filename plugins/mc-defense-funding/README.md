@@ -1,4 +1,4 @@
-# MC Capture
+# MC Defense Funding
 
 A Claude plugin for defense founders and small businesses. It finds funding opportunities that fit your technology, sends you new ones every week, and argues both sides of a pursuit before you spend weeks writing.
 
@@ -34,8 +34,16 @@ The `usaspending`, `ecfr`, `federal-register`, `gsa-calc`, `bls-oews` and `gsa-p
 
 ```
 /plugin marketplace add m4ndolore/mc
-/plugin install mc-capture@mc
+/plugin install mc-defense-funding@mc
 ```
+
+**Gemini CLI:**
+
+```
+gemini extensions install https://github.com/m4ndolore/mc
+```
+
+Gemini CLI loads the skills only when Agent Skills are turned on in its settings. Without them, the MCP tools still work.
 
 **Connector only:** in claude.ai, add a custom connector with the URL `https://api.mergecombinator.com/mcp` to use the tools without the skills.
 
