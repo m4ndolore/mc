@@ -1,0 +1,35 @@
+{
+  "name": "mc-defense-funding",
+  "version": "0.4.0",
+  "description": "Find defense funding (SBIR/STTR, DARPA, DIU, SAM.gov), get weekly alerts, research competitors, price to win, outline proposals and red-team a bid.",
+  "mcpServers": {
+    "mc-opportunities": {
+      "type": "http",
+      "url": "https://api.mergecombinator.com/mcp"
+    },
+    "usaspending": {
+      "type": "http",
+      "url": "https://usaspending.1102tools.com/mcp"
+    },
+    "ecfr": {
+      "type": "http",
+      "url": "https://ecfr.1102tools.com/mcp"
+    },
+    "federal-register": {
+      "type": "http",
+      "url": "https://federal-register.1102tools.com/mcp"
+    },
+    "gsa-calc": {
+      "type": "http",
+      "url": "https://gsa-calc.1102tools.com/mcp"
+    },
+    "bls-oews": {
+      "type": "http",
+      "url": "https://bls-oews.1102tools.com/mcp"
+    },
+    "gsa-perdiem": {
+      "type": "http",
+      "url": "https://gsa-perdiem.1102tools.com/mcp"
+    }
+  }
+}

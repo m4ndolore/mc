@@ -1,16 +1,17 @@
 # mc
 
-Claude plugins from [Merge Combinator](https://mergecombinator.com), a venture studio for national security.
+Plugins for Claude and Gemini CLI from [Merge Combinator](https://mergecombinator.com), a venture studio for national security.
 
 ```
-/plugin marketplace add m4ndolore/mc
+/plugin marketplace add m4ndolore/mc                                 # Claude Code
+gemini extensions install https://github.com/m4ndolore/mc            # Gemini CLI
 ```
 
 ## Plugins
 
 | Plugin | What it does | Status |
 |---|---|---|
-| [MC Capture](plugins/mc-capture/README.md) (`mc-capture`) | Find defense funding opportunities, get weekly alerts, research incumbents and competitors, price to win, outline compliant proposals, and steel-man and red-team a bid | 0.3.0 |
+| [MC Defense Funding](plugins/mc-defense-funding/README.md) (`mc-defense-funding`) | Find defense funding opportunities, get weekly alerts, research incumbents and competitors, price to win, outline compliant proposals, and steel-man and red-team a bid | 0.4.0 |
 
 Install one with `/plugin install <plugin>@mc`.
 
@@ -25,12 +26,15 @@ plugins/
       plugin.json        manifest (name, version, icon, URLs)
       icon.svg
     .mcp.json            MCP servers the plugin connects
+    gemini-extension.json
+                         the same servers for Gemini CLI
     skills/<skill>/
       SKILL.md           instructions Claude follows
       references/        detail the skill loads when it needs it
     README.md
     PRIVACY.md
     TERMS.md
+server.json              MCP Registry entry for the opportunities server
 tests/                   structure checks for every plugin
 ```
 
@@ -48,5 +52,13 @@ python3 -m unittest discover tests     # manifest and skill structure
 claude plugin validate .               # marketplace and plugin manifests
 ./build.sh                             # checks, then dist/ upload files
 ```
+
+## Releasing
+
+1. Bump `version` in `plugin.json`, `gemini-extension.json` and `server.json`. The tests fail if they differ.
+2. Run `./build.sh`.
+3. Tag `v<version>` and create a GitHub release with `dist/gemini/<plugin>.tar.gz` as its only asset. Gemini CLI installs and updates from the latest release, and the [extension gallery](https://geminicli.com/extensions/) indexes it through the `gemini-cli-extension` repository topic.
+4. Publish the MCP Registry entry: `mcp-publisher login github`, then `mcp-publisher publish`.
+5. Resubmit the plugin in the Claude directory (claude.ai/directory/manage) if its listing should change.
 
 The opportunities service and MCP server live in Merge Combinator's site repository (`cloudflare/opportunities-api`).
