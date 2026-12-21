@@ -12,8 +12,8 @@ SAM.gov page URLs use an internal UUID, not the notice number. `sam.gov/opp/<NOT
 
 ## Procedure
 
-1. Call `search_opportunities` with the notice number as `keyword` and `sources: ["sam"]`. The MC server only indexes DoD special notices, solicitations and sources sought from the last six months, so a miss here does not mean the notice does not exist.
-2. If it is not found, search `https://sam.gov/search/?index=opp&keywords=<NOTICE_ID>` in a browser if one is available. SAM.gov is a single-page app that takes 5–8 seconds to render. Check both Active and Inactive: notices stay visible about 15 days after the response deadline.
+1. Use the plugin's `sam` server from 1102tools. Search by notice or solicitation identifier, then check related notices and revisions. Distinguish the latest deadline from superseded dates. Report attachment coverage separately. Missing attachments alone do not establish that access is restricted.
+2. If unavailable or inconclusive, check active and inactive records on SAM.gov. MC's optional `sources: ["sam"]` fallback only searches titles for recent DoD special notices, solicitations and sources sought. Never treat a title miss as evidence that an identifier or archived notice does not exist.
 3. Open the public page `sam.gov/opp/<UUID>/view`. Search results link to `/workspace/contract/opp/…`, which needs a login: strip `workspace/contract/` to get the public page.
 4. Record: title, notice ID, type, status, published date, response deadline, NAICS, set-aside, place of performance, description, attachments, points of contact, and amendment history.
 

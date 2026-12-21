@@ -1,13 +1,18 @@
-# MC Defense Funding
+# Build What Matters
 
-A Claude plugin for defense founders and small businesses. It finds funding opportunities that fit your technology, sends you new ones every week, and argues both sides of a pursuit before you spend weeks writing.
+Who has paid for this problem? Who else is working on it? What should you test before committing another month of engineering?
+
+Try **“We help maintenance crews predict failures without network access. Compare our prototype with MC builders, check who has paid for similar work and suggest one field test.”**
+
+The assessment cites public builder profiles, separates actual obligations from open notices and flags gaps in coverage. The included directory snapshot is dated October 3, 2026. Searches use public keywords. Keep proprietary details out of search terms. The install ID remains `mc-defense-funding`.
 
 ## Skills
 
 | Skill | What it does |
 |---|---|
+| `build-what-matters` | Compares demand, adjacent work, likely partners and the strongest reason to reconsider. Proposes a measurable field test. |
 | `find-opportunities` | Searches open and upcoming DoD SBIR/STTR, DARPA, DIU, GoColosseum, Ratio Exchange and SAM.gov opportunities and ranks them against your company. Looks up a SAM.gov notice by ID. |
-| `opportunity-alerts` | Sets up a weekly email of new matches. You confirm by email before anything is sent. |
+| `opportunity-alerts` | Sets up a weekly email of new matches. Confirm by email to activate. The SAM portion covers only the default drone and artificial intelligence feed. |
 | `market-research` | Finds the incumbent, sizes up competitors and teammates, shows what an agency spends on a technology area, and lists contracts ending soon, from USAspending award data. |
 | `bid-review` | Steel-mans and red-teams a pursuit, idea or draft against the evaluation criteria, the incumbent and the clauses that apply, and gives a bid, shape-first or no-bid call with next actions. |
 | `price-to-win` | Builds a bottom-up estimate from labor rates, travel and other costs, checks it against comparable awards and the solicitation's limit, and gives a floor, target and ceiling price. |
@@ -18,7 +23,8 @@ A Claude plugin for defense founders and small businesses. It finds funding oppo
 
 | Server | Tools the skills use |
 |---|---|
-| `mc-opportunities` (`api.mergecombinator.com/mcp`), run by Merge Combinator | `search_opportunities`, `get_opportunity`, `defense_intel_feed`, `washington_briefing`, `events_outlook`, `create_alert` |
+| `mc-opportunities` (`api.mergecombinator.com/mcp`), run by Merge Combinator | `search_builders`, `search_opportunities`, `get_opportunity`, `defense_intel_feed`, `washington_briefing`, `events_outlook`, `create_alert` |
+| `sam` (`sam.1102tools.com/mcp`) | Notice search and history, available attachments, entities and exclusions |
 | `usaspending` (`usaspending.1102tools.com/mcp`) | `search_awards`, `spending_by_category`, `lookup_piid`, `get_award_detail`, `get_idv_activity`, `search_recipients`, `search_subawards` |
 | `ecfr` (`ecfr.1102tools.com/mcp`) | `lookup_far_clause`, `find_far_definition` |
 | `federal-register` (`federal-register.1102tools.com/mcp`) | `open_comment_periods`, `far_case_history`, `search_documents` |
@@ -26,7 +32,7 @@ A Claude plugin for defense founders and small businesses. It finds funding oppo
 | `bls-oews` (`bls-oews.1102tools.com/mcp`) | `igce_wage_benchmark`, `get_wage_data`, `compare_metros`, `list_common_soc_codes` |
 | `gsa-perdiem` (`gsa-perdiem.1102tools.com/mcp`) | `estimate_travel_cost`, `lookup_city_perdiem` |
 
-The `usaspending`, `ecfr`, `federal-register`, `gsa-calc`, `bls-oews` and `gsa-perdiem` servers are free, keyless, open-source servers from [1102tools](https://github.com/1102tools-dev/federal-contracting-mcps). Merge Combinator does not run them. [CONNECTORS.md](CONNECTORS.md) lists them and the other connectors that work with these skills: SAM.gov entity lookup, GovTribe, HigherGov, Google Calendar, Drive, Notion and HubSpot.
+The `sam`, `usaspending`, `ecfr`, `federal-register`, `gsa-calc`, `bls-oews` and `gsa-perdiem` servers are free, keyless, open-source servers from [1102tools](https://github.com/1102tools-dev/federal-contracting-mcps). Merge Combinator does not run them. [CONNECTORS.md](CONNECTORS.md) lists them and the other connectors that work with these skills: GovTribe, HigherGov, Google Calendar, Drive, Notion and HubSpot.
 
 ## Install
 
@@ -64,6 +70,7 @@ The skills send data to the MCP servers above and to the services below. Each on
 | 1102tools servers (`usaspending`, `ecfr`, `federal-register`) | `market-research`, `bid-review`, `price-to-win` | Agency, keyword, NAICS, PSC, contract number, company name or clause number |
 | 1102tools servers (`gsa-calc`, `bls-oews`, `gsa-perdiem`) | `price-to-win` | Labor category, occupation code, experience level, city or metro area. Never your rates, salaries or prices. |
 | `api.mergecombinator.com/api/opportunities` (REST) | `find-opportunities`, only if the connector is unavailable | Search terms and filters |
+| 1102tools `sam` | `find-opportunities` | Public search terms, notice or solicitation number, entity name or UEI |
 | sam.gov | `find-opportunities`, looking up a specific notice, if Claude has web access | The notice number |
 | govtribe.com, highergov.com, fpds.gov | Same, when SAM.gov has too little detail | The notice number or title |
 | Web search | Same | The notice number and title words |

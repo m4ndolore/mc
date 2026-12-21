@@ -1,11 +1,15 @@
 {
   "name": "mc-defense-funding",
-  "version": "0.4.0",
-  "description": "Find defense funding (SBIR/STTR, DARPA, DIU, SAM.gov), get weekly alerts, research competitors, price to win, outline proposals and red-team a bid.",
+  "version": "0.5.0",
+  "description": "Compare your product with public work from Merge Combinator builders, trace funding and test what sets it apart. Find opportunities, partners and a practical next experiment.",
   "mcpServers": {
     "mc-opportunities": {
       "type": "http",
       "url": "https://api.mergecombinator.com/mcp"
+    },
+    "sam": {
+      "type": "http",
+      "url": "https://sam.1102tools.com/mcp"
     },
     "usaspending": {
       "type": "http",
