@@ -4,6 +4,10 @@
       "type": "http",
       "url": "https://api.mergecombinator.com/mcp"
     },
+    "sam": {
+      "type": "http",
+      "url": "https://sam.1102tools.com/mcp"
+    },
     "usaspending": {
       "type": "http",
       "url": "https://usaspending.1102tools.com/mcp"

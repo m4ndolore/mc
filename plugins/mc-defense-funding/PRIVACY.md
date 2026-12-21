@@ -1,19 +1,19 @@
 # Privacy Policy
 
-**MC Defense Funding**
-Effective date: October 23, 2026 (revised November 19, 2026 to add three servers to section 5A; revised December 8, 2026 to rename the Plugin from MC Capture to MC Defense Funding)
+**Build What Matters**
+Effective date: October 23, 2026 (revised November 19, 2026 to add three servers to section 5A; revised December 8, 2026 to rename the Plugin from MC Capture to MC Defense Funding). December 21, 2026 update for Build What Matters, public builder comparisons and the SAM.gov connector.
 
-This policy describes how the MC Defense Funding plugin (the "Plugin") and the Merge Combinator opportunities service it connects to (the "Service") handle information. In this policy, "you" means the person using the Plugin, "Merge Combinator" means the publisher of the Plugin and operator of the Service, and "Your Information" means any document, company detail or other content you share while using the Plugin.
+This policy describes how the Build What Matters plugin (the "Plugin") and the Merge Combinator opportunities service it connects to (the "Service") handle information. In this policy, "you" means the person using the Plugin, "Merge Combinator" means the publisher of the Plugin and operator of the Service, and "Your Information" means any document, company detail or other content you share while using the Plugin.
 
 ## 1. What the Plugin contains
 
-The Plugin is a set of skills, a connection to the Service at https://api.mergecombinator.com/mcp, and connections to six public data servers operated by 1102tools (section 5A). The skills are instructions that Claude follows. The Plugin contains no scripts and stores no files.
+The Plugin includes a dated copy of public company profiles for offline comparison, a set of skills, a connection to the Service at https://api.mergecombinator.com/mcp, and connections to seven public data servers operated by 1102tools (section 5A). The skills are instructions that Claude follows. The Plugin contains no scripts and stores no files.
 
 ## 2. Information sent to the Service
 
 When Claude uses the Service on your behalf, the Plugin sends the following to Merge Combinator:
 
-- **Searches:** the search terms, source filters and status filters for each opportunity search, and the topic identifier for each topic lookup.
+- **Searches:** public keywords for builder comparisons, the search terms, source filters and status filters for each opportunity search, and the topic identifier for each topic lookup.
 - **Alerts:** if you ask for an email alert, your email address, the keywords you choose and the source filters you choose.
 
 The Plugin does not send Your Information to the Service in any other case. Documents you share for a bid review or a writing task, and any voice profile you build, stay in your Claude conversation and in files you choose to save.
@@ -37,6 +37,7 @@ Merge Combinator uses alert information only to send the weekly digest you confi
 
 The Plugin also connects to these servers, which 1102tools operates and Merge Combinator does not control:
 
+- https://sam.1102tools.com/mcp (public notices, attachments, entities and exclusions)
 - https://usaspending.1102tools.com/mcp (federal award data)
 - https://ecfr.1102tools.com/mcp (FAR and DFARS text)
 - https://federal-register.1102tools.com/mcp (federal rulemaking)
@@ -44,7 +45,7 @@ The Plugin also connects to these servers, which 1102tools operates and Merge Co
 - https://bls-oews.1102tools.com/mcp (occupational wage data)
 - https://gsa-perdiem.1102tools.com/mcp (federal travel per diem rates)
 
-When Claude uses them, the Plugin sends search terms such as an agency name, keyword, NAICS or PSC code, contract number, company name, clause number, labor category, occupation code, experience level or city. The Plugin does not send your own labor rates, salaries or prices to them. The Plugin does not send your documents, email address or voice profile to them. 1102tools states that its hosted servers do not log searches or keep IP addresses. Its privacy policy at https://1102tools.com/privacy governs that data, not this policy.
+When Claude uses them, the Plugin sends search terms such as an agency name, keyword, NAICS or PSC code, contract number, notice ID, UEI, company name, clause number, labor category, occupation code, experience level or city. The Plugin does not send your own labor rates, salaries or prices to them. The Plugin does not send your documents, email address or voice profile to them. 1102tools states that its hosted servers do not log searches or keep IP addresses. Its privacy policy at https://1102tools.com/privacy governs that data, not this policy.
 
 ## 6. Unsubscribing and deletion
 

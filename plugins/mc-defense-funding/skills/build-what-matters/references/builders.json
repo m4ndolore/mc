@@ -1,0 +1,670 @@
+{
+  "exported": "2026-10-03",
+  "source": "https://mergecombinator.com/data/companies-public.json",
+  "builders": [
+    {
+      "name": "300 Below Inc.",
+      "productName": "Deep Cryogenic Proceesing",
+      "missionArea": "Maintenance",
+      "technologyArea": "Advanced Materials",
+      "description": "Reliability, double weapons life, double engine life, double brake life, double pump life, double electric motor life. 200% gains for 20% cost.",
+      "website": "https://www.300below.com"
+    },
+    {
+      "name": "AEROSENS",
+      "productName": "AeroISU and AeroCMS",
+      "missionArea": "Logistics",
+      "technologyArea": "Wireless Technology,Integrated Sensing and Cyber",
+      "description": "AEROSENS transform readiness with smart sensors, real-time tracking, tamper alerts, and instant digital inspections, even without connectivity.",
+      "website": "https://www.aerosens.com"
+    },
+    {
+      "name": "Agventure Tech INC",
+      "productName": "AUV - 1",
+      "missionArea": "Logistics",
+      "technologyArea": "Trusted AI / Autonomy",
+      "description": "We provide light duty autonomous utility vehicles for quick deploy perimeter defense, casualty med evac, and supply distribution.",
+      "website": "https://agventuretech.com"
+    },
+    {
+      "name": "Airtrek Robotics",
+      "productName": "i-trek",
+      "missionArea": "Maintenance",
+      "technologyArea": "Trusted AI / Autonomy",
+      "description": "Wingwalking and FOD walks consume significant manpower, yet human errors in manual handling cause damage, impacting the defense fleet readiness.",
+      "website": "https://www.airtrekrobotics.com"
+    },
+    {
+      "name": "Alitheon, Inc.",
+      "productName": "FeaturePrint",
+      "missionArea": "Logistics",
+      "technologyArea": "Advanced Computing and Software",
+      "description": "Eliminating counterfeits and gray market items from entering DoD; streamlining inventory management; reducing human error from misidentification",
+      "website": "https://alitheon.com"
+    },
+    {
+      "name": "Anuma Aerospace Corporation",
+      "productName": "Airborne Reconnaissance and Geospatial Intelligence Utility System (ARGUS)",
+      "missionArea": "Intel and Battlespace Awareness",
+      "technologyArea": null,
+      "description": "Limited endurance and loiter of aerial ISR sensors.",
+      "website": "https://anumaaerospace.com"
+    },
+    {
+      "name": "Ardent MC",
+      "productName": "GeoAI",
+      "missionArea": "Intel and Battlespace Awareness",
+      "technologyArea": "Trusted AI / Autonomy",
+      "description": "Too much data for analysts to find what they're looking for and connect the dots",
+      "website": "https://www.ardentmc.com"
+    },
+    {
+      "name": "ARES Security",
+      "productName": "AVERT",
+      "missionArea": "Force Protection (Defense)",
+      "technologyArea": "Trusted AI / Autonomy,Human-Machine Interfaces",
+      "description": "Physical security for fixed / expeditionary sites is challenged by evolving threats (ie Ukrainian attack on 40 Russian A/C) and personnel shortages.",
+      "website": "https://aressecuritycorp.com"
+    },
+    {
+      "name": "Bayes Edge",
+      "productName": "VR Swarm",
+      "missionArea": "Joint Fires (Offense)",
+      "technologyArea": "Wireless Technology",
+      "description": "The problem is to deliver ordinance accurately in offensive and insurgent operations. Single drones are more susceptible to known countermeasures.",
+      "website": "https://bayesedge.com"
+    },
+    {
+      "name": "BestDefense, Inc",
+      "productName": "Vortex",
+      "missionArea": "Cyber",
+      "technologyArea": "Advanced Computing and Software,Integrated Sensing and Cyber",
+      "description": "Slow, costly, and complex red team operations and long mean-time to remediation of critical vulnerabilities in mission critical software and infrastructure",
+      "website": "https://bestdefense.io"
+    },
+    {
+      "name": "BKPK, Inc.",
+      "productName": "BKPK PowerPacks and PowerDocks",
+      "missionArea": "Logistics",
+      "technologyArea": "Energy Resilience",
+      "description": "Silent, portable power for dispersed ops where generators are loud, fuel is risky, and legacy systems can’t keep up.",
+      "website": "https://bkpk.ai"
+    },
+    {
+      "name": "BlackBox Energy Systems",
+      "productName": "TruVolt Motor",
+      "missionArea": "Joint Fires (Offense)",
+      "technologyArea": "Energy Resilience",
+      "description": "Need for better, lighter, quiet, thermally efficient motors for drones made in the USA",
+      "website": "https://blackboxenergysystems.com/index.html"
+    },
+    {
+      "name": "Cachai",
+      "productName": "Altiro Collaborative Autonomy Platform",
+      "missionArea": "Command and Control",
+      "technologyArea": "Advanced Computing and Software,Trusted AI / Autonomy",
+      "description": "They're making lots of drones, and they're making each individual drone very smart, but there's no distributed nervous system that turns a group of individual maneuvering drones into the problem-solving unit of adaptive capability that would constitute a swarm.",
+      "website": "https://www.cachai.io"
+    },
+    {
+      "name": "Carolina Unmanned Vehicles Inc.",
+      "productName": "Expeditionary Aerostat System",
+      "missionArea": "Command and Control",
+      "technologyArea": "Integrated Sensing and Cyber",
+      "description": "providing wide area (60 miles) persistent C3, EW, surveillance in a mobile configuration, with low manpower, logistics and C-130 transportabilty",
+      "website": "https://www.carolinaunmanned.com"
+    },
+    {
+      "name": "Confidencial Inc.",
+      "productName": "Confidencial Data-centric Protection-platform (CDP)",
+      "missionArea": "Cyber",
+      "technologyArea": "Advanced Computing and Software,Integrated Sensing and Cyber,Trusted AI / Autonomy",
+      "description": "High-profile breaches show perimeter defenses aren't enough. Zero Trust helps, but adoption is slow and rarely focuses on the core issue - your data.",
+      "website": "https://www.confidencial.io"
+    },
+    {
+      "name": "Corvus Industries",
+      "productName": "ATLATL",
+      "missionArea": "Force Protection (Defense)",
+      "technologyArea": "Trusted AI / Autonomy,Aerospace,Sub-systems",
+      "description": "Group 1 and 2 drones that are impervious to EW and drone swarms",
+      "website": "https://corvusind.com"
+    },
+    {
+      "name": "DataSoft Corp.",
+      "productName": "RAP & MTR",
+      "missionArea": "Comm",
+      "technologyArea": "Wireless Technology",
+      "description": "Secure wireless communications at tactical edge",
+      "website": "https://www.datasoft.com"
+    },
+    {
+      "name": "Decisive",
+      "productName": "Distributed Data Framework",
+      "missionArea": "Intel and Battlespace Awareness",
+      "technologyArea": "Advanced Computing and Software",
+      "description": "Integration of disparate data sources, sensors, formats, and algorithms to empower decision advantage at the",
+      "website": "https://www.decisivellc.us"
+    },
+    {
+      "name": "Defense Unicorns",
+      "productName": "UDS",
+      "missionArea": "Maintenance",
+      "technologyArea": "Advanced Computing and Software",
+      "description": "Software deployment from enterprise to DDIL edge environments",
+      "website": "https://www.defenseunicorns.com"
+    },
+    {
+      "name": "Desert Rotor",
+      "productName": "MIRA X & COMMAND XD",
+      "missionArea": "Command and Control",
+      "technologyArea": "Wireless Technology",
+      "description": "Interoperability Across Platforms, Multi-Domain Operations (MDO), Next-Generation 5G / SATCOM, Operational Efficiency & Reduced Cognitive Load",
+      "website": "https://www.desertrotor.com"
+    },
+    {
+      "name": "Dev Technology Group",
+      "productName": "Secure software development, DevSecOps, biometrics, AI/ML",
+      "missionArea": "Information",
+      "technologyArea": "Advanced Computing and Software",
+      "description": "Dev Technology Group builds Secure software development, DevSecOps, biometrics, AI/ML, a software capability for Information missions.",
+      "website": "https://devtechnology.com"
+    },
+    {
+      "name": "DigitalCM LLC",
+      "productName": "Immersive Training Network (ITN)",
+      "missionArea": "Force Protection (Defense)",
+      "technologyArea": "Advanced Computing and Software,Human-Machine Interfaces",
+      "description": "DOD training faces challenges with time, funding, standards, and consistency. Our solution ensures standardized, reliable access.",
+      "website": "https://www.digitalcm.com"
+    },
+    {
+      "name": "Divergent Space Technologies",
+      "productName": "GEOx",
+      "missionArea": "Intel and Battlespace Awareness",
+      "technologyArea": "Advanced Computing and Software",
+      "description": "NTM Overhead is not widely available to the Warfighter. Access to USG paid for Commercial Proliferated Systems offer a \"Persistent Stare\" over the INDOPACOM AOR.",
+      "website": "https://www.divergent.space"
+    },
+    {
+      "name": "Dmaterial IP, LLC.",
+      "productName": "Rigid Inflatable Combat System (RICS)",
+      "missionArea": "Logistics",
+      "technologyArea": "Advanced Materials",
+      "description": "Most vehicles can’t quickly evacuate casualties or carry bulk cargo without pre-installed systems, delaying missions and endangering lives.",
+      "website": "https://www.dmaterial.com"
+    },
+    {
+      "name": "Duality Systems",
+      "productName": "Balance Scheduler",
+      "missionArea": "Command and Control",
+      "technologyArea": "Advanced Computing and Software,Trusted AI / Autonomy,Human-Machine Interfaces",
+      "description": "Inefficient manpower and resource allocation (complex scheduling)",
+      "website": "https://dualitysys.com"
+    },
+    {
+      "name": "Dunedain",
+      "productName": "Warmind",
+      "missionArea": "Command and Control",
+      "technologyArea": "Trusted AI / Autonomy",
+      "description": "AI accelerated workflows for staff and line units",
+      "website": "https://www.dunedainsystems.com"
+    },
+    {
+      "name": "ElectricFish Energy Inc",
+      "productName": "ANCHOR Microgrid for Operational Energy Resilience",
+      "missionArea": "Logistics",
+      "technologyArea": "Energy Resilience,Trusted AI / Autonomy,Integrated Sensing and Cyber",
+      "description": "Aging grid, soaring AI/eVTOL peak loads, and fuel-heavy genset stopgaps leave bases without rapid, resilient power.",
+      "website": "https://www.electricfish.co"
+    },
+    {
+      "name": "EM Sektet",
+      "productName": "Propellantless Thruster",
+      "missionArea": "Force Protection (Defense)",
+      "technologyArea": "Space Technology",
+      "description": "Propulsion in space. Refueling, maneuvering, space combat",
+      "website": "https://www.sektet.com"
+    },
+    {
+      "name": "EvoLux Transportation, LLC",
+      "productName": "EvoLux's Air Charter Marketplace and SkyShare Reservation Platform",
+      "missionArea": "Logistics",
+      "technologyArea": "Advanced Computing and Software",
+      "description": "Optimizing air mobility logistics and modernizing user experience interfaces for DoD Personnel to improve scheduling and efficiencies",
+      "website": "https://www.evo-lux.com"
+    },
+    {
+      "name": "FibrX",
+      "productName": "FibrX",
+      "missionArea": "Maintenance",
+      "technologyArea": "Integrated Sensing and Cyber,Trusted AI / Autonomy,Maritime",
+      "description": "FibrX solves the problem of hidden structural degradation—like corrosion and fatigue—by providing real-time fiber optic monitoring that prevents mission failures, reduces maintenance costs, and extends asset life across all domains",
+      "website": "https://www.fibrx.io"
+    },
+    {
+      "name": "Flagged Inc.",
+      "productName": "Flagged",
+      "missionArea": "Cyber",
+      "technologyArea": "Trusted AI / Autonomy",
+      "description": "Phishing, business email compromise, social engineering scams, and zero day vulnerabilities across multiple communication systems.",
+      "website": "https://www.getflagged.net"
+    },
+    {
+      "name": "Gallatin AI",
+      "productName": "Navigator",
+      "missionArea": "Logistics",
+      "technologyArea": "Trusted AI / Autonomy",
+      "description": "Gallatin is aiming to establish logistics decision dominance for the US military and our allies.",
+      "website": "https://www.gallatin.ai"
+    },
+    {
+      "name": "Genesis Codes Inc",
+      "productName": "Software Defined Data Transport Acceleration",
+      "missionArea": "Comm",
+      "technologyArea": "Advanced Computing and Software,Space Technology,Wireless Technology",
+      "description": "Move data faster (10X throughput, 10% latency), safer and more resiliently, in challenging networks.",
+      "website": "https://www.genesis-codes.com"
+    },
+    {
+      "name": "Hadron Industries",
+      "productName": "Advanced Collaboration Enterprise Services (ACES)",
+      "missionArea": "Command and Control",
+      "technologyArea": "Advanced Computing and Software",
+      "description": "Hadron Industries builds Advanced Collaboration Enterprise Services (ACES), a software capability for Command and Control missions.",
+      "website": "https://www.hadronindustries.com"
+    },
+    {
+      "name": "Helical Solar",
+      "productName": "Expeditionary Hybrid Solar Microgrid",
+      "missionArea": "Logistics",
+      "technologyArea": "Energy Resilience",
+      "description": "Extend generator to five 9's reliability (99.999%) uptime while minimizing fuel consumption/recurring maintenance and mitigating fuel shortage events.",
+      "website": "https://helicalsolar.com"
+    },
+    {
+      "name": "HI-Spectral",
+      "productName": "HI-SNAP",
+      "missionArea": "Intel and Battlespace Awareness",
+      "technologyArea": "Space Technology",
+      "description": "Traditional high-perf snapshot hyperspectral systems are too large to deploy on drones and cubesats",
+      "website": "https://www.hispectral.com"
+    },
+    {
+      "name": "High Entropy Security",
+      "productName": "UAS Key Recovery",
+      "missionArea": "Cyber",
+      "technologyArea": "Integrated Sensing and Cyber,Quantum Science,Advanced Computing and Software",
+      "description": "Securing cryptographic keys in jammed, Zero-Trust environments",
+      "website": "https://highentropysecurity.com"
+    },
+    {
+      "name": "Husmann Technolgies",
+      "productName": "Theia",
+      "missionArea": "Logistics",
+      "technologyArea": "Energy Resilience",
+      "description": "Problem: Automate mechanical systems monitoring and understanding.",
+      "website": "https://husmanntech.com"
+    },
+    {
+      "name": "Infinite Composites, Inc.",
+      "productName": "Infinite Composites Pressure Vessel",
+      "missionArea": "Joint Fires (Offense)",
+      "technologyArea": "Advanced Materials,Space Technology,Hypersonics",
+      "description": "Enabling vehicles to travel further, faster, or carry more payload by reducing the weight and increasing capacity of pressurized fuel storage tanks.",
+      "website": "https://infinitecomposites.com"
+    },
+    {
+      "name": "Intelligenic",
+      "productName": "Intelligenic",
+      "missionArea": "Information",
+      "technologyArea": "Trusted AI / Autonomy",
+      "description": "The Software Development Life Cycle (SDLC) is highly manual, resulting in inefficiencies, high costs, and long delivery times.",
+      "website": "https://intelligenic.ai"
+    },
+    {
+      "name": "Jericho Security",
+      "productName": "Phish Story",
+      "missionArea": "Cyber",
+      "technologyArea": "Trusted AI / Autonomy,Advanced Computing and Software,Integrated Sensing and Cyber",
+      "description": "Defensive & Offensive Social Engineering",
+      "website": "https://www.jerichosecurity.com"
+    },
+    {
+      "name": "Kinard Technologies",
+      "productName": "BAOWOLF & AMPT",
+      "missionArea": "Force Protection (Defense)",
+      "technologyArea": "Advanced Computing and Software",
+      "description": "Small UAS and FPVs that threaten to tactically and strategically defeat the US",
+      "website": "https://kinardtechnologies.com"
+    },
+    {
+      "name": "Kindo",
+      "productName": "Kindo",
+      "missionArea": "Cyber",
+      "technologyArea": "Trusted AI / Autonomy",
+      "description": "Kindo’s Chat Actions automate workflows—no code or middleware needed. Agents act, not just watch, with built-in governance and auditability.",
+      "website": "https://www.kindo.ai"
+    },
+    {
+      "name": "Kinnami",
+      "productName": "AmiShare - Secure Resilient Edge Data Mesh",
+      "missionArea": "Information",
+      "technologyArea": "Advanced Computing and Software,Trusted AI / Autonomy",
+      "description": "Kinnami AmiShare enables secure, resilient data sharing and access in contested, disconnected, and multi-domain defense environments.",
+      "website": "https://www.kinnami.com"
+    },
+    {
+      "name": "LeVanta Tech Inc.",
+      "productName": "HALIA",
+      "missionArea": "Intel and Battlespace Awareness",
+      "technologyArea": "Maritime,Aerospace",
+      "description": "Persistent rough sea float combined with high speed flight",
+      "website": "https://levantatech.com"
+    },
+    {
+      "name": "Leviathan Air",
+      "productName": "Ground Effect Vehicles",
+      "missionArea": "Intel and Battlespace Awareness",
+      "technologyArea": "Maritime,Aerospace",
+      "description": "Moving cargo and mission specific payloads quickly long distance over oceans, esspecally in Indo Pacom. But without the need for runways.",
+      "website": "https://www.leviathan-air.com"
+    },
+    {
+      "name": "Lionfish Cyber Security",
+      "productName": "Cyber Tackle Box™ Workforce & Compliance Platform",
+      "missionArea": "Cyber",
+      "technologyArea": "Integrated Sensing and Cyber",
+      "description": "The DoD faces a 28,000-person cyber talent gap. Lionfish recruits and trains college students in CMMC/CCP, deploys them to help the DoD supply chain with compliance, then transitions them into DoD cyber roles — building the next generation of mission-ready defenders.",
+      "website": "https://lionfishcybersecurity.com"
+    },
+    {
+      "name": "Lymbic AI",
+      "productName": "Neuroprint",
+      "missionArea": "Cyber",
+      "technologyArea": "Biotechnology,Advanced Computing and Software",
+      "description": "Lymbic AI builds Neuroprint, a hardware and software capability for Cyber missions.",
+      "website": "https://lymbic.ai"
+    },
+    {
+      "name": "Modular Misfits",
+      "productName": "Strategic Harmonization and Fires Toolkit",
+      "missionArea": "Joint Fires (Offense)",
+      "technologyArea": "Advanced Computing and Software",
+      "description": "Kill chains fail in contested environments because fires can’t be coordinated fast across services, systems, or degraded comms.",
+      "website": "https://modularmisfits.com"
+    },
+    {
+      "name": "Motibera, Inc.",
+      "productName": "Motibera Halo",
+      "missionArea": "Maintenance",
+      "technologyArea": "Sub-systems",
+      "description": "Motibera is addressing critical reliability and acoustic stealth limitations of electric motors by replacing conventional bearings with fully integrated magnetic levitation systems.",
+      "website": "https://motibera.com"
+    },
+    {
+      "name": "Mythos AI",
+      "productName": "ASV Autonomy Stack",
+      "missionArea": "Command and Control",
+      "technologyArea": "Trusted AI / Autonomy",
+      "description": "The US needs robust, field-proven systems that reduce reliance on large crews and improve real-time decision-making and resilience across the fleet.",
+      "website": "https://mythos-ai.com"
+    },
+    {
+      "name": "NetCentrics Corporation",
+      "productName": "Wraith",
+      "missionArea": "Cyber",
+      "technologyArea": "Integrated Sensing and Cyber",
+      "description": "The lack of unified, real-time, and mission-relevant visibility across diverse and distributed assets — especially in low-bandwidth, intermittent, or denied communications environments.",
+      "website": "https://netcentrics.com"
+    },
+    {
+      "name": "Nighthawk Integrated Solutions LLC",
+      "productName": "OverWatch Locator (OWL)",
+      "missionArea": "Force Protection (Defense)",
+      "technologyArea": "Wireless Technology",
+      "description": "Deployable 3D Interior Tracking System for Personnel and Equipment to within structures with 1 meter accuracy",
+      "website": "https://www.nighthawkis.com"
+    },
+    {
+      "name": "Nooks",
+      "productName": "Nooks",
+      "missionArea": "Information",
+      "technologyArea": "Sub-systems",
+      "description": "Classified access for startups and Defense Industrial Base overall",
+      "website": "https://nooks.works"
+    },
+    {
+      "name": "O Analytics",
+      "productName": "Space Object Custody Management System (SOCMS)",
+      "missionArea": "Force Protection (Defense)",
+      "technologyArea": "Trusted AI / Autonomy,Advanced Computing and Software",
+      "description": "Limited capability to detect and classify unknown space objects in real-time.",
+      "website": "https://www.o-analytics.com"
+    },
+    {
+      "name": "Optimized Optics, Inc.",
+      "productName": "AI for Optical Systems Design",
+      "missionArea": "Intel and Battlespace Awareness",
+      "technologyArea": "Advanced Computing and Software,Trusted AI / Autonomy",
+      "description": "Designing better optical systems, from laser communications to sensors for self-driving cars",
+      "website": "https://optimizedoptics.ai"
+    },
+    {
+      "name": "Photon-X, Inc.",
+      "productName": "Photon-X Sensor",
+      "missionArea": "Force Protection (Defense)",
+      "technologyArea": "Integrated Sensing and Cyber,Trusted AI / Autonomy",
+      "description": "Passive threat detection and ranging and equipment inspection",
+      "website": "https://photon-x.com"
+    },
+    {
+      "name": "Pulse Space",
+      "productName": "Pulse Space",
+      "missionArea": "Joint Fires (Offense)",
+      "technologyArea": "Space Technology",
+      "description": "latency of data gathering in space and point-to-point transit time in delivering effects.",
+      "website": "https://www.pulsespace.com"
+    },
+    {
+      "name": "Quantum Research Sciences",
+      "productName": "Quantum Software",
+      "missionArea": "Logistics",
+      "technologyArea": "Quantum Science",
+      "description": "Heuristics are ubiquitously used to guesstimate solutions. Our tech ends reliance on this inaccurate \"guessing\" to quickly deliver exact answers.",
+      "website": "https://quantumresearchsciences.com"
+    },
+    {
+      "name": "Radius Method",
+      "productName": "Crystal Tower",
+      "missionArea": "Information",
+      "technologyArea": "Trusted AI / Autonomy",
+      "description": "Most DoD programs lack a secure AI software factory capable of delivering compliant, governable agentic workflows at mission speed.",
+      "website": "https://radiusmethod.com"
+    },
+    {
+      "name": "Redshred",
+      "productName": "Redshred",
+      "missionArea": "Maintenance",
+      "technologyArea": "Advanced Computing and Software,Trusted AI / Autonomy",
+      "description": "Redshred improves readiness by using AI to enable digital transformation of documents into data for maintenance, sustainment, and operations.",
+      "website": "https://redshred.com"
+    },
+    {
+      "name": "RelayNexus",
+      "productName": "Underwater laser communications system",
+      "missionArea": "Comm",
+      "technologyArea": "Maritime",
+      "description": "Exposure of submarines when needing to surface every 11 hours increase signature exposure and Remote Operated Vehicles (ROV) using tethered systems have limited depth and mobility capacity.",
+      "website": "https://relaynexus.net"
+    },
+    {
+      "name": "Rune Aero",
+      "productName": "Rune Areo",
+      "missionArea": "Logistics",
+      "technologyArea": "Energy Resilience,Trusted AI / Autonomy",
+      "description": "Moving air cargo in contested in infrastructure-limited environments",
+      "website": "https://runeaero.tech"
+    },
+    {
+      "name": "Safire Technology Group",
+      "productName": "Safire Products & Systems with Safer and High Density Batteries",
+      "missionArea": "Force Protection (Defense)",
+      "technologyArea": "Energy Resilience,Advanced Materials",
+      "description": "The modern battlefield is rapidly becoming more electrified—but the energy systems powering it are outdated.",
+      "website": "https://www.safire.co"
+    },
+    {
+      "name": "Sentient Science",
+      "productName": "DigitalClone for In-Situ Monitoring",
+      "missionArea": "Logistics",
+      "technologyArea": "Advanced Computing and Software",
+      "description": "Implementation of additively manufactured parts for aerospace is significantly hampered by lack of process insight and in-situ quality controls",
+      "website": "https://sentientscience.com"
+    },
+    {
+      "name": "Sheridan Technologies",
+      "productName": "MAIO (Modular AI Overwatch) a Modular AI Autonomy Platform for ISR and intercept",
+      "missionArea": "Joint Fires (Offense)",
+      "technologyArea": "Trusted AI / Autonomy,Integrated Sensing and Cyber,Aerospace",
+      "description": "Warfighters in GPS-denied, RF-contested environments lack autonomous ISR and counter-UAS intercept capability that doesn’t rely on satellite navigation or remote piloting.",
+      "website": "https://sheridantech.io"
+    },
+    {
+      "name": "Skyline Nav AI, Inc.",
+      "productName": "Pathfinder: GPS-Independent Software",
+      "missionArea": "Logistics",
+      "technologyArea": "Trusted AI / Autonomy,Advanced Computing and Software",
+      "description": "Determining precise location is extremely challenging when GPS, cellular, and Wi-Fi signals are unavailable, unreliable, or jammed.",
+      "website": "https://www.skylinenav.com"
+    },
+    {
+      "name": "Smarter Reality",
+      "productName": "Smarter Reality",
+      "missionArea": null,
+      "technologyArea": null,
+      "description": "Smarter Reality builds training and simulation technology for DoD. The company is an Inc. 5000, Austin Fast 50 and Financial Times 500 company for 2023 and 2024. The company has won eleven defense SBIR awards and three DAF technology challenges, including being a finalist with PACAF's \"Expedient Basing Challenge.\" We have multiple products in market with DoD. Our most recent project is the Site Selection and Visitation System, SAAS that identifies, evaluates ranks and simulates contingency and expedient airfields to support DAF's \"Agile Combat Employment\" initiative.",
+      "website": null
+    },
+    {
+      "name": "Spectrum Defense Systems",
+      "productName": "Dynamic Radio Emulator System (DRES)",
+      "missionArea": "Joint Fires (Offense)",
+      "technologyArea": "Wireless Technology,Integrated Sensing and Cyber,Sub-systems",
+      "description": "EW training and deception ops lack low-cost, modular emitters that flexibly emulate diverse RF signals. Current systems are expensive, rigid, and slow to deploy, limiting realistic, adaptive threat replication in dynamic environments.",
+      "website": "https://www.linkedin.com/company/spectrum-defense-systems"
+    },
+    {
+      "name": "Starcycle",
+      "productName": "Defense OS: Agentic AI Workflow Engine",
+      "missionArea": "Administration",
+      "technologyArea": "Trusted AI / Autonomy",
+      "description": "Administrative drag in regulated, multi-party workflows delays fielding and starves warfighters of timely capability.",
+      "website": "https://starcycle.ai"
+    },
+    {
+      "name": "Stitch3D",
+      "productName": "Stitch3D",
+      "missionArea": "Intel and Battlespace Awareness",
+      "technologyArea": "Advanced Computing and Software",
+      "description": "Stitch3D brings 3D point clouds and geospatial data to the web with tools for storage, visualization, analytics, and collaboration.",
+      "website": "https://www.stitch3d.io"
+    },
+    {
+      "name": "Sunnoo",
+      "productName": "Sunnoo Mighticon",
+      "missionArea": "Logistics",
+      "technologyArea": "Energy Resilience",
+      "description": "In the electrified battlefield, fuel dependence, detectability, and power disruption are putting missions and lives at risk. Sunnoo solves this by delivering reliable, off-grid energy that keeps warfighters powered, protected, and operational and empowers decision-making superiority.",
+      "website": "https://sunnoo.co"
+    },
+    {
+      "name": "Swarmbotics AI",
+      "productName": "FireAnt",
+      "missionArea": "Force Protection (Defense)",
+      "technologyArea": "Trusted AI / Autonomy,Human-Machine Interfaces,Integrated Sensing and Cyber",
+      "description": "Swarmbotics AI builds FireAnt, a hardware and software capability for Force Protection (Defense) missions.",
+      "website": "https://swarmbotics.ai"
+    },
+    {
+      "name": "SynapseMX",
+      "productName": "Production Control Platform",
+      "missionArea": "Maintenance",
+      "technologyArea": "Human-Machine Interfaces,Advanced Computing and Software",
+      "description": "We help maintenance teams work better together to get assets back in the air sooner",
+      "website": "https://synapsemx.com"
+    },
+    {
+      "name": "The Fraclex Group",
+      "productName": "Thefraclexgroup",
+      "missionArea": null,
+      "technologyArea": null,
+      "description": "The Fraclex Group represents 20+ years of lived subject matter expertise in targeting, cybersecurity, Ai, special operations, counterterrorism, cryptography, quantum, training, threat assessment, and social engineering. Our co-founding team has operationally led, mitigated, and even generated threat matrices that have continually evolved over the last twenty years- and will continue to mitigate threats and undermine adversaries at the tip of the cyber spear.Registering in March 2024, we were immediately selected to SOCOM foundries 14 & 15 (Tampa and London), and SOCOM RCA 15 Scotland (SOCOM, UK MOD). We thus far have bootstrapped close to 200K of co-founder investment into business development, operational, and small scale engineering costs to document requirements in depth bespoke to end user groups, to develop SOF peculiar, conventional, and special activity orientated capability prototypes for lab, then mixed and live, operational scenarios and exercises.Our contract options/structures in discussion include SOF, ARSOF, and international SOF; conventional forces (all); Pentagon; Treasury for irregular warfare; and DOE exclusive cybersecurity license with Argonne National Lab. Commercial engagements include oil&gas, sports and entertainment, fintech, commercial and tactical training ranges, and educational wargaming (multi-uni wargaming initiative that is already in development). Our MOSA tranche capability and architectural dev approach will include multi capability, multimodal, multi environmental deployment of fully encrypted features and architectures, with initial foundational support by offensive/defensive/decoy cyber, adaptive autonomy, adaptive gen/small AI, quantum, and direct energy effects in synthetic and mixed development. These effects, combined with integrated cutting edge capabilities/effects of collaborative partners, will support and scale the larger tactical to enterprise (live & in tandem) architectural fusion and multi-layer deployments (kinetic and non kinetic) in any environment, at the point of need. We will weave small and large language model fusion, tactical edge and OSINT feed integrations into gamification, cyber and AI testbeds and wings, deploying novel offensive measures via enhanced psy ops, exploitation and targeting, and intelligent disruption of adversaries and asymmetrical threat vectors. This new multi-layer aggregated data fusion and real time live environment inclusion will utterly disrupt and transform training, wargaming, and intelligence worlds, fusing and operating at levels we have never seen and have now grounded in a near future reality of a Ready Player One (on steroids) Digital Field of Dreams. If we are selected, and with your support- we WILL build a FUSION Field of Dreams,and ‘they’-our future of fused cyber, AI, and quantum- will come.",
+      "website": null
+    },
+    {
+      "name": "Trackable Health AI",
+      "productName": "Trackable Health AI",
+      "missionArea": "Information",
+      "technologyArea": "Human-Machine Interfaces",
+      "description": "Trackable Health AI builds Trackable Health AI, a hardware and software capability for Information missions.",
+      "website": "https://trackablehealth.ai"
+    },
+    {
+      "name": "Ultraview AI",
+      "productName": "DragunFly GVI",
+      "missionArea": "Maintenance",
+      "technologyArea": "Trusted AI / Autonomy,Advanced Computing and Software",
+      "description": "Class A/B mishaps are up 10% as maintainer losses grow. Ultraview fills the gap with automated, expert-level aircraft inspections.",
+      "website": "https://www.ultraview.io"
+    },
+    {
+      "name": "Ulysses",
+      "productName": "Mako AUV and Thresher ASV",
+      "missionArea": "Intel and Battlespace Awareness",
+      "technologyArea": "Advanced Computing and Software,Trusted AI / Autonomy,Integrated Sensing and Cyber",
+      "description": "Coasts/subsea assets are exploited/damaged; fleets lack affordable, persistent, scalable surface-and-subsea surveillance and intervention solutions.",
+      "website": "https://www.ulysses.eco"
+    },
+    {
+      "name": "X-Hab 3D, Inc.",
+      "productName": "Mobile Robotic 3D Concrete Printing System",
+      "missionArea": "Force Protection (Defense)",
+      "technologyArea": "Advanced Materials",
+      "description": "The DoD lacks rapid construction capability for ACE in the Indo-Pacific; labor and logistics intensive, transport constraints.",
+      "website": "https://www.xhab3d.com"
+    },
+    {
+      "name": "XR 2 LEAD LLC",
+      "productName": "Mariner-SIM (Maritine Adv RF Training and readiness Simulator)",
+      "missionArea": "Comm",
+      "technologyArea": "Trusted AI / Autonomy",
+      "description": "XR 2 LEAD LLC builds Mariner-SIM (Maritine Adv RF Training and readiness Simulator), a software capability for Comm missions.",
+      "website": "https://www.xr2lead.com"
+    },
+    {
+      "name": "XVector",
+      "productName": "Xvector",
+      "missionArea": null,
+      "technologyArea": null,
+      "description": "XVector builds Xvector, a software capability for national security missions.",
+      "website": null
+    },
+    {
+      "name": "Zephr.xyz Inc.",
+      "productName": "Zephr",
+      "missionArea": "Intel and Battlespace Awareness",
+      "technologyArea": "Advanced Computing and Software,Integrated Sensing and Cyber",
+      "description": "There is a lack of low bandwidth and low profile capabilities to map jamming/spoofing areas of impact and locate emitters for targeting.",
+      "website": "https://www.zephr.xyz"
+    },
+    {
+      "name": "ZeroMark, Inc.",
+      "productName": "Apex",
+      "missionArea": "Joint Fires (Offense)",
+      "technologyArea": "Trusted AI / Autonomy,Human-Machine Interfaces",
+      "description": "America has overmatch everywhere but the trigger where our warfighters still fight peer-to-peer.",
+      "website": "https://zeromark.com"
+    }
+  ]
+}

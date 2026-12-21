@@ -22,7 +22,7 @@ Tell the user this before you create anything:
 
 1. **Get the user's own email address.** Ask for it. Never use an address the user did not give you for this purpose, and never sign up someone else.
 2. **Choose keywords.** Up to 10, each a short phrase. Turn the company profile into the terms agencies use: a technology ("edge AI"), a mission ("counter-UAS"), and a component or program if they care about one. Fewer, sharper terms give a better digest. If you just ran `find-opportunities`, reuse the terms that found real matches.
-3. **Choose sources** only if the user wants fewer: `sbir`, `darpa`, `diu`, `colosseum`, `ratio`, `sam`. Default is all.
+3. **Choose sources** only if the user wants fewer: `sbir`, `darpa`, `diu`, `colosseum`, `ratio`, `sam`. Default is all. Explain that MC alerts filter a limited feed. SAM coverage in the digest is restricted to the drone and artificial intelligence default searches. A 1102tools search does not create a subscription or expand that coverage.
 4. **Confirm.** Show the address, keywords and sources and ask "Create this alert?" Call `create_alert` only after a yes.
 5. **Report the result** in one line: "Confirmation sent to <email>. Click the link in it within 48 hours to start the Monday digest."
 

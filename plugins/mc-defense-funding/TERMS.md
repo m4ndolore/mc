@@ -1,9 +1,9 @@
 # Terms of Service
 
-**MC Defense Funding**
-Effective date: October 23, 2026 (section 7 revised to name the 1102tools servers; revised December 8, 2026 to rename the Plugin from MC Capture to MC Defense Funding)
+**Build What Matters**
+Effective date: October 23, 2026 (section 7 revised to name the 1102tools servers; revised December 8, 2026 to rename the Plugin from MC Capture to MC Defense Funding). December 21, 2026 update for Build What Matters, public builder comparisons and the SAM.gov connector.
 
-These terms govern your use of the MC Defense Funding plugin (the "Plugin") and the Merge Combinator opportunities service it connects to at https://api.mergecombinator.com (the "Service"). In these terms, "you" means the person using the Plugin or the Service, and "Merge Combinator" means the publisher of the Plugin and operator of the Service. By using the Plugin or the Service, you agree to these terms.
+These terms govern your use of the Build What Matters plugin (the "Plugin") and the Merge Combinator opportunities service it connects to at https://api.mergecombinator.com (the "Service"). In these terms, "you" means the person using the Plugin or the Service, and "Merge Combinator" means the publisher of the Plugin and operator of the Service. By using the Plugin or the Service, you agree to these terms.
 
 ## 1. What the Service provides
 
@@ -38,7 +38,7 @@ Documents and information you share with Claude while using the Plugin remain yo
 
 ## 7. Third-party sources and services
 
-Listings link to websites that Merge Combinator does not operate. Those websites are governed by their own terms. The Plugin also connects to the USAspending, eCFR and Federal Register servers operated by 1102tools, which Merge Combinator does not operate and which are not part of the Service. Merge Combinator does not guarantee their availability or the accuracy of their data, and they are governed by their own terms. The Plugin runs inside Claude, which is governed by Anthropic's terms and not by these terms.
+Listings link to websites that Merge Combinator does not operate. Those websites are governed by their own terms. The Plugin also connects to the SAM.gov, USAspending, eCFR, Federal Register, GSA CALC, BLS OEWS and GSA per diem servers operated by 1102tools, which Merge Combinator does not operate and which are not part of the Service. Merge Combinator does not guarantee their availability or the accuracy of their data, and they are governed by their own terms. The Plugin runs inside Claude, which is governed by Anthropic's terms and not by these terms.
 
 ## 8. Availability
 

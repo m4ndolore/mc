@@ -10,7 +10,7 @@
     {
       "name": "mc-defense-funding",
       "source": "./plugins/mc-defense-funding",
-      "description": "Find defense funding opportunities, get weekly alerts, research incumbents and competitors, price to win, outline compliant proposals, and steel-man and red-team a bid before you write it."
+      "description": "Compare your product with public work from Merge Combinator builders, trace funding and test what sets it apart. Find opportunities, partners and a practical next experiment."
     }
   ]
 }
