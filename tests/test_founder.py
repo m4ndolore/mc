@@ -2,7 +2,7 @@ import json
 import unittest
 from pathlib import Path
 
-plugin = Path(__file__).resolve().parents[1] / "plugins/mc-defense-funding"
+plugin = Path(__file__).resolve().parents[1] / "plugins/mc-capture"
 
 class FounderTest(unittest.TestCase):
     def test_identity(self):

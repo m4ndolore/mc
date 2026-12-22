@@ -34,7 +34,7 @@ Merge Combinator may block any use that breaks these rules.
 
 ## 6. Your content
 
-Documents and information you share with Claude while using the Plugin remain yours. The Plugin does not send them to the Service. The information the Service receives is described in the Privacy Policy at https://github.com/m4ndolore/mc/blob/main/plugins/mc-defense-funding/PRIVACY.md.
+Documents and information you share with Claude while using the Plugin remain yours. The Plugin does not send them to the Service. The information the Service receives is described in the Privacy Policy at https://github.com/m4ndolore/mc/blob/main/plugins/mc-capture/PRIVACY.md.
 
 ## 7. Third-party sources and services
 

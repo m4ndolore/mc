@@ -11,7 +11,9 @@ python3 -m unittest discover -s tests -q
 rm -rf dist
 mkdir -p dist/gemini
 for plugin in plugins/*/; do
-  name=$(basename "$plugin")
+  # Name dist files after the plugin, not its folder: plugins/mc-capture holds
+  # mc-defense-funding (see README).
+  name=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["name"])' "${plugin}.claude-plugin/plugin.json")
   (cd "$plugin" && zip -qr "../../dist/${name}.plugin" . -x '*.DS_Store')
   tar -czf "dist/gemini/${name}.tar.gz" -C "$plugin" --exclude '.DS_Store' --exclude '.claude-plugin' --exclude '.mcp.json' .
   for dir in "$plugin"skills/*/; do

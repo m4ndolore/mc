@@ -11,9 +11,11 @@ gemini extensions install https://github.com/m4ndolore/mc            # Gemini CL
 
 | Plugin | What it does | Status |
 |---|---|---|
-| [Build What Matters](plugins/mc-defense-funding/README.md) (`mc-defense-funding`) | Compare your product with public work from Merge Combinator builders, trace funding and test what sets it apart. Find opportunities, partners and a practical next experiment. | 0.5.0 |
+| [Build What Matters](plugins/mc-capture/README.md) (`mc-defense-funding`) | Compare your product with public work from Merge Combinator builders, trace funding and test what sets it apart. Find opportunities, partners and a practical next experiment. | 0.5.0 |
 
 Install one with `/plugin install <plugin>@mc`.
+
+`mc-defense-funding` lives in `plugins/mc-capture`, its name before the 0.4.0 rename. The Claude directory submission is tied to that folder and cannot be pointed at a new one, so keep the folder name. The plugin name, install ID and dist files stay `mc-defense-funding`.
 
 ## Repository layout
 
